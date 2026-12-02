@@ -1,4 +1,4 @@
-// ✏️ Edit this file: it fills the About page.
+
 const base = import.meta.env.BASE_URL
 
 export const profile = {
@@ -6,7 +6,7 @@ export const profile = {
   initials: 'Dni',
   github: 'https://github.com/DANIYYL',
   repo: 'https://github.com/DANIYYL/Glassi-Dashboard',
-  resume: `https://github.com/DANIYYL`,
+  resume: `https://daniyyl.github.io/Portfolio/`,
   role: { en: 'Full-Stack Developer', fa: 'Full-stack Developer' },
   bio: {
     en: 'I build fast, accessible interfaces with smooth motion. This dashboard is a playground for charts.',
